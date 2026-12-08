@@ -1,13 +1,12 @@
 {
-  "name": "GS Point Pro - Sistema de Gestão & POS",
-  "short_name": "GS Point Pro",
-  "description": "Sistema POS e Gestão de Stock Offline-First para Restaurantes, Bares e Lojas",
-  "start_url": "./2026GSPOINT.html",
-  "scope": "./",
+  "name": "Restaurante Pro - Gestão SaaS",
+  "short_name": "RestaurantePro",
+  "description": "Sistema de Gestão de Caixa, Stock e Vendas para Restaurantes e Bares em Moçambique",
+  "start_url": "./index.html",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#0f172a",
-  "theme_color": "#2563eb",
+  "background_color": "#ffffff",
+  "theme_color": "#007bff",
+  "orientation": "portrait-primary",
   "icons": [
     {
       "src": "icon-192.png",
